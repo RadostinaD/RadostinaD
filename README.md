@@ -12,10 +12,8 @@ Technical Skills
 
  -> Other Tools: Blender, KiCad
 
-## Projects
 
- -> CarbonTracker: Desktop application developed using C# and WPF.
-
- -> Linux Console I/O Library: Custom C library replicating core conio.h functionality on Linux using termios and ANSI escape sequences.
-
- -> Parking Penalty Database: Relational database project developed using MySQL.
+**Projects**
+- [conio-linux](https://github.com/RadostinaD/conio-linux) – C library replicating conio.h on Linux (termios, ANSI escape sequences)
+- [carbon-tracker](https://github.com/RadostinaD/carbon-tracker) – C# / WPF app comparing value and reference types in .NET
+- [parking-fines-db](https://github.com/RadostinaD/parking-fines-db) – MySQL database with triggers, constraints and stored procedures
