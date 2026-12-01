@@ -18,4 +18,4 @@ Technical Skills
 
  -> Linux Console I/O Library: Custom C library replicating core conio.h functionality on Linux using termios and ANSI escape sequences.
 
- -> Parking Penalty Database: Relational database project developed using MySQL and SQL.
+ -> Parking Penalty Database: Relational database project developed using MySQL.
